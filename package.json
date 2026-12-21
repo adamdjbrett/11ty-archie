@@ -6,7 +6,8 @@
   "scripts": {
     "build": "rm -rf _site && eleventy && pagefind --site _site --glob \"**/*.html\"",
     "build:ci": "npm run build",
-    "start": "eleventy --serve --incremental"
+    "start": "npm run dev",
+    "dev": "eleventy --incremental --serve --port=8080"
   },
   "engines": {
     "node": ">=24",
